@@ -1,0 +1,588 @@
+0 verbose cli /home/ubuntu/.nvm/versions/node/v22.12.0/bin/node /home/ubuntu/.nvm/versions/node/v22.12.0/bin/npm
+1 info using npm@10.8.3
+2 info using node@v22.12.0
+3 silly config load:file:/home/ubuntu/.nvm/versions/node/v22.12.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/ubuntu/trip-planner-frontend/.npmrc
+5 silly config load:file:/home/ubuntu/.npmrc
+6 silly config load:file:/home/ubuntu/.nvm/versions/node/v22.12.0/etc/npmrc
+7 verbose title npm install tailwindcss-animate class-variance-authority lucide-react clsx tailwind-merge
+8 verbose argv "install" "tailwindcss-animate" "class-variance-authority" "lucide-react" "clsx" "tailwind-merge"
+9 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2025-08-10T22_30_29_954Z-
+10 verbose logfile /home/ubuntu/.npm/_logs/2025-08-10T22_30_29_954Z-debug-0.log
+11 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+12 silly logfile start cleaning logs, removing 1 files
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest tailwindcss-animate@*
+16 silly packumentCache full:https://registry.npmjs.org/tailwindcss-animate cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/tailwindcss-animate 141ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/tailwindcss-animate set size:undefined disposed:false
+19 silly fetch manifest tailwindcss@^3.4.16
+20 silly packumentCache full:https://registry.npmjs.org/tailwindcss cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/tailwindcss 26ms (cache hit)
+22 silly packumentCache full:https://registry.npmjs.org/tailwindcss set size:9321144 disposed:false
+23 silly fetch manifest class-variance-authority@*
+24 silly packumentCache full:https://registry.npmjs.org/class-variance-authority cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/class-variance-authority 55ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/class-variance-authority set size:undefined disposed:false
+27 silly fetch manifest lucide-react@*
+28 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/lucide-react 67ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/lucide-react set size:undefined disposed:false
+31 silly fetch manifest react@^18.3.1
+32 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/react 15ms (cache hit)
+34 silly packumentCache full:https://registry.npmjs.org/react set size:5926605 disposed:false
+35 silly fetch manifest clsx@*
+36 silly packumentCache full:https://registry.npmjs.org/clsx cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/clsx 31ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/clsx set size:undefined disposed:false
+39 silly fetch manifest tailwind-merge@*
+40 silly packumentCache full:https://registry.npmjs.org/tailwind-merge cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/tailwind-merge 56ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/tailwind-merge set size:undefined disposed:false
+43 silly placeDep ROOT class-variance-authority@0.7.1 OK for: trip-planner-frontend@0.0.0 want: *
+44 silly placeDep ROOT clsx@2.1.1 OK for: trip-planner-frontend@0.0.0 want: *
+45 silly placeDep ROOT lucide-react@0.539.0 OK for: trip-planner-frontend@0.0.0 want: *
+46 silly placeDep ROOT tailwind-merge@3.3.1 OK for: trip-planner-frontend@0.0.0 want: *
+47 silly placeDep ROOT tailwindcss-animate@1.0.7 OK for: trip-planner-frontend@0.0.0 want: *
+48 silly fetch manifest clsx@^2.1.1
+49 silly packumentCache full:https://registry.npmjs.org/clsx cache-miss
+50 http fetch GET 200 https://registry.npmjs.org/clsx 6ms (cache hit)
+51 silly packumentCache full:https://registry.npmjs.org/clsx set size:42506 disposed:false
+52 silly reify moves {}
+53 silly audit bulk request {
+53 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+53 silly audit   '@ampproject/remapping': [ '2.3.0' ],
+53 silly audit   '@babel/code-frame': [ '7.27.1' ],
+53 silly audit   '@babel/compat-data': [ '7.28.0' ],
+53 silly audit   '@babel/core': [ '7.28.0' ],
+53 silly audit   '@babel/generator': [ '7.28.0' ],
+53 silly audit   '@babel/helper-compilation-targets': [ '7.27.2' ],
+53 silly audit   '@babel/helper-globals': [ '7.28.0' ],
+53 silly audit   '@babel/helper-module-imports': [ '7.27.1' ],
+53 silly audit   '@babel/helper-module-transforms': [ '7.27.3' ],
+53 silly audit   '@babel/helper-plugin-utils': [ '7.27.1' ],
+53 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+53 silly audit   '@babel/helper-validator-identifier': [ '7.27.1' ],
+53 silly audit   '@babel/helper-validator-option': [ '7.27.1' ],
+53 silly audit   '@babel/helpers': [ '7.28.2' ],
+53 silly audit   '@babel/parser': [ '7.28.0' ],
+53 silly audit   '@babel/plugin-transform-react-jsx-self': [ '7.27.1' ],
+53 silly audit   '@babel/plugin-transform-react-jsx-source': [ '7.27.1' ],
+53 silly audit   '@babel/template': [ '7.27.2' ],
+53 silly audit   '@babel/traverse': [ '7.28.0' ],
+53 silly audit   '@babel/types': [ '7.28.2' ],
+53 silly audit   '@esbuild/aix-ppc64': [ '0.25.8' ],
+53 silly audit   '@esbuild/android-arm': [ '0.25.8' ],
+53 silly audit   '@esbuild/android-arm64': [ '0.25.8' ],
+53 silly audit   '@esbuild/android-x64': [ '0.25.8' ],
+53 silly audit   '@esbuild/darwin-arm64': [ '0.25.8' ],
+53 silly audit   '@esbuild/darwin-x64': [ '0.25.8' ],
+53 silly audit   '@esbuild/freebsd-arm64': [ '0.25.8' ],
+53 silly audit   '@esbuild/freebsd-x64': [ '0.25.8' ],
+53 silly audit   '@esbuild/linux-arm': [ '0.25.8' ],
+53 silly audit   '@esbuild/linux-arm64': [ '0.25.8' ],
+53 silly audit   '@esbuild/linux-ia32': [ '0.25.8' ],
+53 silly audit   '@esbuild/linux-loong64': [ '0.25.8' ],
+53 silly audit   '@esbuild/linux-mips64el': [ '0.25.8' ],
+53 silly audit   '@esbuild/linux-ppc64': [ '0.25.8' ],
+53 silly audit   '@esbuild/linux-riscv64': [ '0.25.8' ],
+53 silly audit   '@esbuild/linux-s390x': [ '0.25.8' ],
+53 silly audit   '@esbuild/linux-x64': [ '0.25.8' ],
+53 silly audit   '@esbuild/netbsd-arm64': [ '0.25.8' ],
+53 silly audit   '@esbuild/netbsd-x64': [ '0.25.8' ],
+53 silly audit   '@esbuild/openbsd-arm64': [ '0.25.8' ],
+53 silly audit   '@esbuild/openbsd-x64': [ '0.25.8' ],
+53 silly audit   '@esbuild/openharmony-arm64': [ '0.25.8' ],
+53 silly audit   '@esbuild/sunos-x64': [ '0.25.8' ],
+53 silly audit   '@esbuild/win32-arm64': [ '0.25.8' ],
+53 silly audit   '@esbuild/win32-ia32': [ '0.25.8' ],
+53 silly audit   '@esbuild/win32-x64': [ '0.25.8' ],
+53 silly audit   '@eslint-community/eslint-utils': [ '4.7.0' ],
+53 silly audit   'eslint-visitor-keys': [ '3.4.3', '4.2.1' ],
+53 silly audit   '@eslint-community/regexpp': [ '4.12.1' ],
+53 silly audit   '@eslint/config-array': [ '0.21.0' ],
+53 silly audit   '@eslint/config-helpers': [ '0.3.1' ],
+53 silly audit   '@eslint/core': [ '0.15.2' ],
+53 silly audit   '@eslint/eslintrc': [ '3.3.1' ],
+53 silly audit   globals: [ '14.0.0', '15.15.0' ],
+53 silly audit   '@eslint/js': [ '9.33.0' ],
+53 silly audit   '@eslint/object-schema': [ '2.1.6' ],
+53 silly audit   '@eslint/plugin-kit': [ '0.3.5' ],
+53 silly audit   '@humanfs/core': [ '0.19.1' ],
+53 silly audit   '@humanfs/node': [ '0.16.6' ],
+53 silly audit   '@humanwhocodes/retry': [ '0.3.1', '0.4.3' ],
+53 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+53 silly audit   '@isaacs/cliui': [ '8.0.2' ],
+53 silly audit   '@jridgewell/gen-mapping': [ '0.3.12' ],
+53 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+53 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.4' ],
+53 silly audit   '@jridgewell/trace-mapping': [ '0.3.29' ],
+53 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+53 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+53 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+53 silly audit   '@pkgjs/parseargs': [ '0.11.0' ],
+53 silly audit   '@rolldown/pluginutils': [ '1.0.0-beta.27' ],
+53 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-android-arm64': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-darwin-arm64': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-darwin-x64': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-freebsd-x64': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-linux-loongarch64-gnu': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.46.2' ],
+53 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.46.2' ],
+53 silly audit   '@types/babel__core': [ '7.20.5' ],
+53 silly audit   '@types/babel__generator': [ '7.27.0' ],
+53 silly audit   '@types/babel__template': [ '7.4.4' ],
+53 silly audit   '@types/babel__traverse': [ '7.28.0' ],
+53 silly audit   '@types/estree': [ '1.0.8' ],
+53 silly audit   '@types/json-schema': [ '7.0.15' ],
+53 silly audit   '@types/node': [ '24.2.1' ],
+53 silly audit   '@types/prop-types': [ '15.7.15' ],
+53 silly audit   '@types/react': [ '18.3.23' ],
+53 silly audit   '@types/react-dom': [ '18.3.7' ],
+53 silly audit   '@typescript-eslint/eslint-plugin': [ '8.39.0' ],
+53 silly audit   ignore: [ '7.0.5', '5.3.2' ],
+53 silly audit   '@typescript-eslint/parser': [ '8.39.0' ],
+53 silly audit   '@typescript-eslint/project-service': [ '8.39.0' ],
+53 silly audit   '@typescript-eslint/scope-manager': [ '8.39.0' ],
+53 silly audit   '@typescript-eslint/tsconfig-utils': [ '8.39.0' ],
+53 silly audit   '@typescript-eslint/type-utils': [ '8.39.0' ],
+53 silly audit   '@typescript-eslint/types': [ '8.39.0' ],
+53 silly audit   '@typescript-eslint/typescript-estree': [ '8.39.0' ],
+53 silly audit   'brace-expansion': [ '2.0.2', '1.1.12' ],
+53 silly audit   minimatch: [ '9.0.5', '3.1.2' ],
+53 silly audit   semver: [ '7.7.2', '6.3.1' ],
+53 silly audit   '@typescript-eslint/utils': [ '8.39.0' ],
+53 silly audit   '@typescript-eslint/visitor-keys': [ '8.39.0' ],
+53 silly audit   '@vitejs/plugin-react': [ '4.7.0' ],
+53 silly audit   acorn: [ '8.15.0' ],
+53 silly audit   'acorn-jsx': [ '5.3.2' ],
+53 silly audit   ajv: [ '6.12.6' ],
+53 silly audit   'ansi-regex': [ '6.1.0', '5.0.1' ],
+53 silly audit   'ansi-styles': [ '4.3.0', '6.2.1' ],
+53 silly audit   'any-promise': [ '1.3.0' ],
+53 silly audit   anymatch: [ '3.1.3' ],
+53 silly audit   arg: [ '5.0.2' ],
+53 silly audit   argparse: [ '2.0.1' ],
+53 silly audit   autoprefixer: [ '10.4.20' ],
+53 silly audit   'balanced-match': [ '1.0.2' ],
+53 silly audit   'binary-extensions': [ '2.3.0' ],
+53 silly audit   braces: [ '3.0.3' ],
+53 silly audit   browserslist: [ '4.25.2' ],
+53 silly audit   callsites: [ '3.1.0' ],
+53 silly audit   'camelcase-css': [ '2.0.1' ],
+53 silly audit   'caniuse-lite': [ '1.0.30001733' ],
+53 silly audit   chalk: [ '4.1.2' ],
+53 silly audit   chokidar: [ '3.6.0' ],
+53 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+53 silly audit   'color-convert': [ '2.0.1' ],
+53 silly audit   'color-name': [ '1.1.4' ],
+53 silly audit   commander: [ '4.1.1' ],
+53 silly audit   'concat-map': [ '0.0.1' ],
+53 silly audit   'convert-source-map': [ '2.0.0' ],
+53 silly audit   'cross-spawn': [ '7.0.6' ],
+53 silly audit   cssesc: [ '3.0.0' ],
+53 silly audit   csstype: [ '3.1.3' ],
+53 silly audit   debug: [ '4.4.1' ],
+53 silly audit   'deep-is': [ '0.1.4' ],
+53 silly audit   didyoumean: [ '1.2.2' ],
+53 silly audit   dlv: [ '1.1.3' ],
+53 silly audit   eastasianwidth: [ '0.2.0' ],
+53 silly audit   'electron-to-chromium': [ '1.5.199' ],
+53 silly audit   'emoji-regex': [ '9.2.2', '8.0.0' ],
+53 silly audit   esbuild: [ '0.25.8' ],
+53 silly audit   escalade: [ '3.2.0' ],
+53 silly audit   'escape-string-regexp': [ '4.0.0' ],
+53 silly audit   eslint: [ '9.33.0' ],
+53 silly audit   'eslint-plugin-react-hooks': [ '5.2.0' ],
+53 silly audit   'eslint-plugin-react-refresh': [ '0.4.20' ],
+53 silly audit   'eslint-scope': [ '8.4.0' ],
+53 silly audit   espree: [ '10.4.0' ],
+53 silly audit   esquery: [ '1.6.0' ],
+53 silly audit   esrecurse: [ '4.3.0' ],
+53 silly audit   estraverse: [ '5.3.0' ],
+53 silly audit   esutils: [ '2.0.3' ],
+53 silly audit   'fast-deep-equal': [ '3.1.3' ],
+53 silly audit   'fast-glob': [ '3.3.3' ],
+53 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+53 silly audit   'fast-levenshtein': [ '2.0.6' ],
+53 silly audit   fastq: [ '1.19.1' ],
+53 silly audit   'file-entry-cache': [ '8.0.0' ],
+53 silly audit   'fill-range': [ '7.1.1' ],
+53 silly audit   'find-up': [ '5.0.0' ],
+53 silly audit   'flat-cache': [ '4.0.1' ],
+53 silly audit   flatted: [ '3.3.3' ],
+53 silly audit   'foreground-child': [ '3.3.1' ],
+53 silly audit   'fraction.js': [ '4.3.7' ],
+53 silly audit   fsevents: [ '2.3.3' ],
+53 silly audit   'function-bind': [ '1.1.2' ],
+53 silly audit   gensync: [ '1.0.0-beta.2' ],
+53 silly audit   glob: [ '10.4.5' ],
+53 silly audit   graphemer: [ '1.4.0' ],
+53 silly audit   'has-flag': [ '4.0.0' ],
+53 silly audit   hasown: [ '2.0.2' ],
+53 silly audit   'import-fresh': [ '3.3.1' ],
+53 silly audit   imurmurhash: [ '0.1.4' ],
+53 silly audit   'is-binary-path': [ '2.1.0' ],
+53 silly audit   'is-core-module': [ '2.16.1' ],
+53 silly audit   'is-extglob': [ '2.1.1' ],
+53 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+53 silly audit   'is-glob': [ '4.0.3' ],
+53 silly audit   'is-number': [ '7.0.0' ],
+53 silly audit   isexe: [ '2.0.0' ],
+53 silly audit   jackspeak: [ '3.4.3' ],
+53 silly audit   jiti: [ '1.21.7' ],
+53 silly audit   'js-tokens': [ '4.0.0' ],
+53 silly audit   'js-yaml': [ '4.1.0' ],
+53 silly audit   jsesc: [ '3.1.0' ],
+53 silly audit   'json-buffer': [ '3.0.1' ],
+53 silly audit   'json-schema-traverse': [ '0.4.1' ],
+53 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+53 silly audit   json5: [ '2.2.3' ],
+53 silly audit   keyv: [ '4.5.4' ],
+53 silly audit   levn: [ '0.4.1' ],
+53 silly audit   lilconfig: [ '3.1.3' ],
+53 silly audit   'lines-and-columns': [ '1.2.4' ],
+53 silly audit   'locate-path': [ '6.0.0' ],
+53 silly audit   'lodash.merge': [ '4.6.2' ],
+53 silly audit   'loose-envify': [ '1.4.0' ],
+53 silly audit   'lru-cache': [ '5.1.1', '10.4.3' ],
+53 silly audit   merge2: [ '1.4.1' ],
+53 silly audit   micromatch: [ '4.0.8' ],
+53 silly audit   minipass: [ '7.1.2' ],
+53 silly audit   ms: [ '2.1.3' ],
+53 silly audit   mz: [ '2.7.0' ],
+53 silly audit   nanoid: [ '3.3.11' ],
+53 silly audit   'natural-compare': [ '1.4.0' ],
+53 silly audit   'node-releases': [ '2.0.19' ],
+53 silly audit   'normalize-path': [ '3.0.0' ],
+53 silly audit   'normalize-range': [ '0.1.2' ],
+53 silly audit   'object-assign': [ '4.1.1' ],
+53 silly audit   'object-hash': [ '3.0.0' ],
+53 silly audit   optionator: [ '0.9.4' ],
+53 silly audit   'p-limit': [ '3.1.0' ],
+53 silly audit   'p-locate': [ '5.0.0' ],
+53 silly audit   'package-json-from-dist': [ '1.0.1' ],
+53 silly audit   'parent-module': [ '1.0.1' ],
+53 silly audit   'path-exists': [ '4.0.0' ],
+53 silly audit   'path-key': [ '3.1.1' ],
+53 silly audit   'path-parse': [ '1.0.7' ],
+53 silly audit   'path-scurry': [ '1.11.1' ],
+53 silly audit   picocolors: [ '1.1.1' ],
+53 silly audit   picomatch: [ '2.3.1', '4.0.3' ],
+53 silly audit   pify: [ '2.3.0' ],
+53 silly audit   pirates: [ '4.0.7' ],
+53 silly audit   postcss: [ '8.4.49', '8.5.6' ],
+53 silly audit   'postcss-import': [ '15.1.0' ],
+53 silly audit   'postcss-js': [ '4.0.1' ],
+53 silly audit   'postcss-load-config': [ '4.0.2' ],
+53 silly audit   'postcss-nested': [ '6.2.0' ],
+53 silly audit   'postcss-selector-parser': [ '6.1.2' ],
+53 silly audit   'postcss-value-parser': [ '4.2.0' ],
+53 silly audit   'prelude-ls': [ '1.2.1' ],
+53 silly audit   punycode: [ '2.3.1' ],
+53 silly audit   'queue-microtask': [ '1.2.3' ],
+53 silly audit   react: [ '18.3.1' ],
+53 silly audit   'react-dom': [ '18.3.1' ],
+53 silly audit   'react-refresh': [ '0.17.0' ],
+53 silly audit   'read-cache': [ '1.0.0' ],
+53 silly audit   readdirp: [ '3.6.0' ],
+53 silly audit   resolve: [ '1.22.10' ],
+53 silly audit   'resolve-from': [ '4.0.0' ],
+53 silly audit   reusify: [ '1.1.0' ],
+53 silly audit   rollup: [ '4.46.2' ],
+53 silly audit   'run-parallel': [ '1.2.0' ],
+53 silly audit   scheduler: [ '0.23.2' ],
+53 silly audit   'shebang-command': [ '2.0.0' ],
+53 silly audit   'shebang-regex': [ '3.0.0' ],
+53 silly audit   'signal-exit': [ '4.1.0' ],
+53 silly audit   'source-map-js': [ '1.2.1' ],
+53 silly audit   'string-width': [ '5.1.2', '4.2.3' ],
+53 silly audit   'strip-ansi': [ '6.0.1', '7.1.0' ],
+53 silly audit   'strip-json-comments': [ '3.1.1' ],
+53 silly audit   sucrase: [ '3.35.0' ],
+53 silly audit   'supports-color': [ '7.2.0' ],
+53 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+53 silly audit   tailwindcss: [ '3.4.16' ],
+53 silly audit   thenify: [ '3.3.1' ],
+53 silly audit   'thenify-all': [ '1.6.0' ],
+53 silly audit   tinyglobby: [ '0.2.14' ],
+53 silly audit   fdir: [ '6.4.6' ],
+53 silly audit   'to-regex-range': [ '5.0.1' ],
+53 silly audit   'ts-api-utils': [ '2.1.0' ],
+53 silly audit   'ts-interface-checker': [ '0.1.13' ],
+53 silly audit   'type-check': [ '0.4.0' ],
+53 silly audit   typescript: [ '5.6.3' ],
+53 silly audit   'typescript-eslint': [ '8.39.0' ],
+53 silly audit   'undici-types': [ '7.10.0' ],
+53 silly audit   'update-browserslist-db': [ '1.1.3' ],
+53 silly audit   'uri-js': [ '4.4.1' ],
+53 silly audit   'util-deprecate': [ '1.0.2' ],
+53 silly audit   vite: [ '6.3.5' ],
+53 silly audit   which: [ '2.0.2' ],
+53 silly audit   'word-wrap': [ '1.2.5' ],
+53 silly audit   'wrap-ansi': [ '8.1.0', '7.0.0' ],
+53 silly audit   yallist: [ '3.1.1' ],
+53 silly audit   yaml: [ '2.8.1' ],
+53 silly audit   'yocto-queue': [ '0.1.0' ],
+53 silly audit   'class-variance-authority': [ '0.7.1' ],
+53 silly audit   clsx: [ '2.1.1' ],
+53 silly audit   'lucide-react': [ '0.539.0' ],
+53 silly audit   'tailwind-merge': [ '3.3.1' ],
+53 silly audit   'tailwindcss-animate': [ '1.0.7' ]
+53 silly audit }
+54 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/fsevents
+55 silly reify mark deleted [ '/home/ubuntu/trip-planner-frontend/node_modules/fsevents' ]
+56 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-win32-x64-msvc
+57 silly reify mark deleted [
+57 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-win32-x64-msvc'
+57 silly reify ]
+58 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-win32-ia32-msvc
+59 silly reify mark deleted [
+59 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-win32-ia32-msvc'
+59 silly reify ]
+60 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-win32-arm64-msvc
+61 silly reify mark deleted [
+61 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-win32-arm64-msvc'
+61 silly reify ]
+62 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-s390x-gnu
+63 silly reify mark deleted [
+63 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-s390x-gnu'
+63 silly reify ]
+64 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-riscv64-musl
+65 silly reify mark deleted [
+65 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-riscv64-musl'
+65 silly reify ]
+66 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-riscv64-gnu
+67 silly reify mark deleted [
+67 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-riscv64-gnu'
+67 silly reify ]
+68 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-ppc64-gnu
+69 silly reify mark deleted [
+69 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-ppc64-gnu'
+69 silly reify ]
+70 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-loongarch64-gnu
+71 silly reify mark deleted [
+71 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-loongarch64-gnu'
+71 silly reify ]
+72 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-arm64-musl
+73 silly reify mark deleted [
+73 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-arm64-musl'
+73 silly reify ]
+74 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-arm64-gnu
+75 silly reify mark deleted [
+75 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-arm64-gnu'
+75 silly reify ]
+76 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-arm-musleabihf
+77 silly reify mark deleted [
+77 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-arm-musleabihf'
+77 silly reify ]
+78 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-arm-gnueabihf
+79 silly reify mark deleted [
+79 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-linux-arm-gnueabihf'
+79 silly reify ]
+80 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-freebsd-x64
+81 silly reify mark deleted [
+81 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-freebsd-x64'
+81 silly reify ]
+82 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-freebsd-arm64
+83 silly reify mark deleted [
+83 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-freebsd-arm64'
+83 silly reify ]
+84 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-darwin-x64
+85 silly reify mark deleted [
+85 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-darwin-x64'
+85 silly reify ]
+86 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-darwin-arm64
+87 silly reify mark deleted [
+87 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-darwin-arm64'
+87 silly reify ]
+88 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-android-arm64
+89 silly reify mark deleted [
+89 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-android-arm64'
+89 silly reify ]
+90 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-android-arm-eabi
+91 silly reify mark deleted [
+91 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@rollup/rollup-android-arm-eabi'
+91 silly reify ]
+92 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/win32-x64
+93 silly reify mark deleted [
+93 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/win32-x64'
+93 silly reify ]
+94 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/win32-ia32
+95 silly reify mark deleted [
+95 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/win32-ia32'
+95 silly reify ]
+96 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/win32-arm64
+97 silly reify mark deleted [
+97 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/win32-arm64'
+97 silly reify ]
+98 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/sunos-x64
+99 silly reify mark deleted [
+99 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/sunos-x64'
+99 silly reify ]
+100 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/openharmony-arm64
+101 silly reify mark deleted [
+101 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/openharmony-arm64'
+101 silly reify ]
+102 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/openbsd-x64
+103 silly reify mark deleted [
+103 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/openbsd-x64'
+103 silly reify ]
+104 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/openbsd-arm64
+105 silly reify mark deleted [
+105 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/openbsd-arm64'
+105 silly reify ]
+106 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/netbsd-x64
+107 silly reify mark deleted [
+107 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/netbsd-x64'
+107 silly reify ]
+108 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/netbsd-arm64
+109 silly reify mark deleted [
+109 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/netbsd-arm64'
+109 silly reify ]
+110 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-s390x
+111 silly reify mark deleted [
+111 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-s390x'
+111 silly reify ]
+112 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-riscv64
+113 silly reify mark deleted [
+113 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-riscv64'
+113 silly reify ]
+114 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-ppc64
+115 silly reify mark deleted [
+115 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-ppc64'
+115 silly reify ]
+116 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-mips64el
+117 silly reify mark deleted [
+117 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-mips64el'
+117 silly reify ]
+118 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-loong64
+119 silly reify mark deleted [
+119 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-loong64'
+119 silly reify ]
+120 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-ia32
+121 silly reify mark deleted [
+121 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-ia32'
+121 silly reify ]
+122 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-arm64
+123 silly reify mark deleted [
+123 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-arm64'
+123 silly reify ]
+124 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-arm
+125 silly reify mark deleted [
+125 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/linux-arm'
+125 silly reify ]
+126 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/freebsd-x64
+127 silly reify mark deleted [
+127 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/freebsd-x64'
+127 silly reify ]
+128 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/freebsd-arm64
+129 silly reify mark deleted [
+129 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/freebsd-arm64'
+129 silly reify ]
+130 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/darwin-x64
+131 silly reify mark deleted [
+131 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/darwin-x64'
+131 silly reify ]
+132 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/darwin-arm64
+133 silly reify mark deleted [
+133 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/darwin-arm64'
+133 silly reify ]
+134 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/android-x64
+135 silly reify mark deleted [
+135 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/android-x64'
+135 silly reify ]
+136 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/android-arm64
+137 silly reify mark deleted [
+137 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/android-arm64'
+137 silly reify ]
+138 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/android-arm
+139 silly reify mark deleted [
+139 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/android-arm'
+139 silly reify ]
+140 verbose reify failed optional dependency /home/ubuntu/trip-planner-frontend/node_modules/@esbuild/aix-ppc64
+141 silly reify mark deleted [
+141 silly reify   '/home/ubuntu/trip-planner-frontend/node_modules/@esbuild/aix-ppc64'
+141 silly reify ]
+142 silly tarball no local data for tailwind-merge@https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-3.3.1.tgz. Extracting by manifest.
+143 silly tarball no local data for lucide-react@https://registry.npmjs.org/lucide-react/-/lucide-react-0.539.0.tgz. Extracting by manifest.
+144 silly tarball no local data for clsx@https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz. Extracting by manifest.
+145 silly tarball no local data for tailwindcss-animate@https://registry.npmjs.org/tailwindcss-animate/-/tailwindcss-animate-1.0.7.tgz. Extracting by manifest.
+146 silly tarball no local data for class-variance-authority@https://registry.npmjs.org/class-variance-authority/-/class-variance-authority-0.7.1.tgz. Extracting by manifest.
+147 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 58ms
+148 silly audit report {}
+149 http fetch GET 200 https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz 74ms (cache miss)
+150 http fetch GET 200 https://registry.npmjs.org/class-variance-authority/-/class-variance-authority-0.7.1.tgz 78ms (cache miss)
+151 http fetch GET 200 https://registry.npmjs.org/tailwindcss-animate/-/tailwindcss-animate-1.0.7.tgz 82ms (cache miss)
+152 http fetch GET 200 https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-3.3.1.tgz 168ms (cache miss)
+153 http fetch GET 200 https://registry.npmjs.org/lucide-react/-/lucide-react-0.539.0.tgz 1001ms (cache miss)
+154 silly ADD node_modules/tailwindcss-animate
+155 silly ADD node_modules/tailwind-merge
+156 silly ADD node_modules/lucide-react
+157 silly ADD node_modules/clsx
+158 silly ADD node_modules/class-variance-authority
+159 silly ADD
+160 silly ADD
+161 silly ADD
+162 silly ADD
+163 silly ADD
+164 silly ADD
+165 silly ADD
+166 silly ADD
+167 silly ADD
+168 silly ADD
+169 silly ADD
+170 silly ADD
+171 silly ADD
+172 silly ADD
+173 silly ADD
+174 silly ADD
+175 silly ADD
+176 silly ADD
+177 silly ADD
+178 silly ADD
+179 silly ADD
+180 silly ADD
+181 silly ADD
+182 silly ADD
+183 silly ADD
+184 silly ADD
+185 silly ADD
+186 silly ADD
+187 silly ADD
+188 silly ADD
+189 silly ADD
+190 silly ADD
+191 silly ADD
+192 silly ADD
+193 silly ADD
+194 silly ADD
+195 silly ADD
+196 silly ADD
+197 silly ADD
+198 silly ADD
+199 silly ADD
+200 silly ADD
+201 silly ADD
+202 silly ADD
+203 verbose cwd /home/ubuntu/trip-planner-frontend
+204 verbose os Linux 5.10.223
+205 verbose node v22.12.0
+206 verbose npm  v10.8.3
+207 verbose exit 0
+208 info ok

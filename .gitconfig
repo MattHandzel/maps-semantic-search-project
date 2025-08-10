@@ -1,0 +1,20 @@
+[merge]
+	conflictstyle = diff3
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[http "https://git-manager.devin.ai/proxy/"]
+	proactiveauth = auto
+[http "http://git-manager.local:7000/proxy/"]
+	proactiveauth = auto
+[credential]
+	helper = /usr/bin/git credential-store --file /opt/.devin/.devin-integration-git-credentials
+[user]
+	name = Devin AI
+	email = 158243242+devin-ai-integration[bot]@users.noreply.github.com
+[url "https://git-manager.devin.ai/proxy/github.com/"]
+	insteadof = git@github.com:
+	insteadof = https://github.com/
+	insteadof = ssh://git@github.com/

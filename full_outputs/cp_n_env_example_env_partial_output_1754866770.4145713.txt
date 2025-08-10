@@ -1,0 +1,120 @@
+Resolving dependencies... (0.2s)
+
+Writing lock file
+Installing dependencies from lock file
+
+Package operations: 0 installs, 1 update, 0 removals
+
+  - Downgrading httpx (0.28.1 -> 0.27.2): Pending...
+  - Downgrading httpx (0.28.1 -> 0.27.2): Downloading... 0%
+  - Downgrading httpx (0.28.1 -> 0.27.2): Downloading... 100%
+  - Downgrading httpx (0.28.1 -> 0.27.2): Installing...
+  - Downgrading httpx (0.28.1 -> 0.27.2)
+
+Installing the current project: app (0.1.0)Installing the current project: app (0.1.0)
+11;?10;?
+   FastAPI   Starting development server 🚀
+ 
+             Searching for package file structure from directories with __init__.py files
+             Importing from /home/ubuntu/trip-planner-backend
+ 
+    module   📁 app            
+             ├── 🐍 __init__.py
+             └── 🐍 main.py    
+ 
+      code   Importing the FastAPI app object from the module with the following code:
+ 
+             from app.main import app
+ 
+       app   Using import string: app.main:app
+ 
+    server   Server started at 8;id=105539;http://127.0.0.1:8000http://127.0.0.1:80008;;
+    server   Documentation at 8;id=292935;http://127.0.0.1:8000/docshttp://127.0.0.1:8000/docs8;;
+ 
+       tip   Running in development mode, for production use: fastapi run
+ 
+             Logs:
+ 
+11;?10;?11;?10;?      INFO   Will watch for changes in these directories: ['/home/ubuntu/trip-planner-backend']
+      INFO   Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+      INFO   Started reloader process [10994] using WatchFiles
+11;?10;?11;?10;?      INFO   Started server process [11005]
+      INFO   Waiting for application startup.
+      INFO   Application startup complete.
+      INFO   127.0.0.1:59504 - "OPTIONS /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:59508 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:59508 - "OPTIONS /plan HTTP/1.1" 200
+      INFO   127.0.0.1:59504 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:36632 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:36632 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:44758 - "OPTIONS /finalize HTTP/1.1" 200
+      INFO   127.0.0.1:44772 - "POST /finalize HTTP/1.1" 200
+      INFO   127.0.0.1:60066 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:60066 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:54706 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:54706 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:51952 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:51952 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:36406 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:36406 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:53252 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:53264 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:33898 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:33898 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:42328 - "OPTIONS /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:42332 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:42332 - "OPTIONS /plan HTTP/1.1" 200
+      INFO   127.0.0.1:42328 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:50138 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:50152 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:50156 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:50164 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:50164 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:50156 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:55396 - "POST /finalize HTTP/1.1" 200
+   WARNING   WatchFiles detected changes in 'app/parsing.py'. Reloading...
+      INFO   Shutting down
+      INFO   Waiting for application shutdown.
+      INFO   Application shutdown complete.
+      INFO   Finished server process [11005]
+11;?10;?11;?10;?      INFO   Started server process [13996]
+      INFO   Waiting for application startup.
+      INFO   Application startup complete.
+      INFO   127.0.0.1:45696 - "POST /parse_prompt HTTP/1.1" 200
+   WARNING   WatchFiles detected changes in 'app/parsing.py'. Reloading...
+      INFO   Shutting down
+      INFO   Waiting for application shutdown.
+      INFO   Application shutdown complete.
+      INFO   Finished server process [13996]
+11;?10;?11;?10;?      INFO   Started server process [14147]
+      INFO   Waiting for application startup.
+      INFO   Application startup complete.
+      INFO   127.0.0.1:45102 - "POST /parse_prompt HTTP/1.1" 200
+   WARNING   WatchFiles detected changes in 'app/main.py'. Reloading...
+      INFO   Shutting down
+      INFO   Waiting for application shutdown.
+      INFO   Application shutdown complete.
+      INFO   Finished server process [14147]
+11;?10;?11;?10;?      INFO   Started server process [14312]
+      INFO   Waiting for application startup.
+      INFO   Application startup complete.
+      INFO   127.0.0.1:59208 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:54352 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:54354 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:54362 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:54378 - "POST /parse_prompt HTTP/1.1" 200
+      INFO   127.0.0.1:54378 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:54362 - "POST /plan HTTP/1.1" 200
+      INFO   127.0.0.1:35474 - "OPTIONS /finalize HTTP/1.1" 200
+      INFO   127.0.0.1:35482 - "POST /finalize HTTP/1.1" 200
+5123;120:85123;120:85123;120:8source /home/ubuntu/.cache/pypoetry/virtualenvs/app-hB1xwvXK-py3.12/bin/activate
+^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\   WARNING   WatchFiles detected changes in 'app/parsing.py'. Reloading...
+      INFO   Shutting down
+      INFO   Waiting for application shutdown.
+      INFO   Application shutdown complete.
+      INFO   Finished server process [14312]
+11;?10;?11;?10;?      INFO   Started server process [15551]
+      INFO   Waiting for application startup.
+      INFO   Application startup complete.
+      INFO   127.0.0.1:60030 - "POST /parse_prompt HTTP/1.1" 200
+^[]11;rgb:1818/1818/1818^[\^[]10;rgb:cccc/cccc/cccc^[\
